@@ -1,0 +1,10 @@
+# Project dependencies for aadhar-python
+# Install with: pip install -r requirements.txt
+
+opencv-python
+pyzbar
+Pillow
+numpy
+cryptography
+# Optional (JPEG2000 support) - may require system libs (OpenJPEG)
+glymur
